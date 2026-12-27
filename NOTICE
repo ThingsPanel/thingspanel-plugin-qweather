@@ -1,0 +1,7 @@
+和风天气 ThingsPanel 连接器
+
+本仓库以 GPL-3.0-only 发布，完整许可证见 LICENSE。
+
+协议兼容参考：Feiyudevs/MiHomeHub，提交 a73bd5937b8a4578ea0eda41739b5fb4fdfba292，Services/Weather/WeatherData.cs 中和风天气 v1 当前实况请求约定。上游项目版权声明为 Copyright (C) 2026 Feiyu。此连接器为独立 Go 实现，仅保留接口路径、X-QW-Api-Key 认证头及响应字段语义，并非对该 C# 文件的逐段复制。
+
+修改声明：新增 ThingsPanel 只读设备发现与采集、输入校验、请求超时与响应大小限制、数据范围检查、模拟器和测试。没有加入密钥或真实天气数据。

@@ -1,0 +1,13 @@
+{
+  "config": {
+    "source_id": "lab-qweather",
+    "api_key": "simulator-key",
+    "api_host": "sim-qweather:8081",
+    "latitude": 39.90,
+    "longitude": 116.40,
+    "location_name": "北京·模拟点"
+  },
+  "remote_id": "39.90,116.40",
+  "expected": {"temperature_c": 26.4},
+  "boundary": "仅适用于使用 -tags tpsim 构建的本地验收二进制；live/sim.py 在 0.0.0.0:8081 提供模拟响应，/etc/hosts 或容器 DNS 需将 sim-qweather 指向模拟器。生产构建拒绝 HTTP 和含端口的 api_host。"
+}
