@@ -1,5 +1,7 @@
 # ThingsPanel 和风天气连接器
 
+[在 ThingsPanel 资源中心查看和风天气当前实况的接入说明](https://r.thingspanel.cn/marketplace/plugins/device/qweather)
+
 这个插件把一个经纬度地点作为 ThingsPanel 只读设备，采集和风天气 v1 当前实况。它需要用户在和风天气控制台获得的 API Key 和可访问的 API Host。连接器不提供密钥，也不会绕过认证。
 
 ## 配置
